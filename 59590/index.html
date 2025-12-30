@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="viewport" content="target-densitydpi=device-dpi, width=device-width"><!--<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">--><meta name="author" content="Netex"><meta name="dcterms.created" content="22-11-2016 14:07:30"><!--[if IE]><meta http-equiv="X-UA-Compatible" content="IE=Edge"><![endif]--><link data-move-head="true" rel="stylesheet" href="commoncontents/kidsBox/js/netex/plugins/audio/netexAudioSkin.css"><link data-move-head="true" rel="stylesheet" href="commoncontents/kidsBox/css/kidsBox_min.css"><link data-move-head="true" rel="stylesheet" href="commoncontents/kidsBox/js/netex/htmlActivity/css/testLC_kidsBox_min.css"><title>Presentation plus</title><link rel="stylesheet" href="commoncontents/ntxtmp/css/libs/jquery-ui.min.css"><link rel="stylesheet" href="commoncontents/ntxtmp/css/libs/normalize.css"><link rel="stylesheet" href="commoncontents/ntxtmp/css/libs/animate.min.css"><link rel="stylesheet" href="commoncontents/ntxtmp/js/netex/plugins/video/netexVideoSkin.css"><link rel="stylesheet" href="commoncontents/ntxtmp/js/netex/plugins/audio/netexAudioSkin.css"><link rel="stylesheet" href="commoncontents/ntxtmp/css/netex/ntxtmp_min.css"><meta name="learningmaker-version" content="4.3.3.3"></head><body data-course-id="CODE-59590" class="teacher-package">
+
+            
+
+
+<div id="page-wrap" class="portrait">
+    <noscript id="gaTrackingConfig" data-ga-tracking-id="UA-8600104-1" data-ga-tracking-product-name="presentationplus" data-ga-tracking-course-name="think" data-ga-tracking-level-name="level4" data-ga-tracking-unit-name=""></noscript>
+
+<div id="main-menu-wrap">
+    <ul class="main-menu enabled" id="main-menu"><li class="main-menu-item home active">  
+            <a href="../index.html" title="Home" class="sprite"></a>
+        </li>
+        <li class="main-menu-item pupil-book active">
+            <span class="sprite" title="Student's Book"></span>
+            <ul class="navigator pupil-book-navigator"></ul></li>
+        <li class="main-menu-item activity-book">
+           <span class="sprite" title="Workbook"></span>
+            <ul class="navigator activity-book-navigator"></ul></li>
+        <li class="main-menu-item media">
+            <span class="sprite" title="Media Library"></span>
+            <ul class="sub-menu" id="sub-menu-media"><li class="sub-menu-item video-popup">    
+                    <span class="sprite" title="Videos"></span>
+                </li>
+                <li class="sub-menu-item audio-popup">   
+                    <span class="sprite" title="Extra Audio"></span>
+                </li>
+                <li class="sub-menu-item flashcard-popup">    
+                    <span class="sprite" title="Flashcards"></span>
+                </li>
+            </ul></li>
+        <li class="main-menu-item resource-popup">
+            <span class="sprite" title="Resources"></span>
+        </li>
+        <li class="main-menu-item link-popup active">
+            <span class="sprite" title="Links"></span>
+        </li>
+        <li class="main-menu-item bookmark active">
+            <span class="sprite" title="Bookmarks"></span>
+            <ul class="sub-menu" id="sub-menu-bookmark"><li class="sub-menu-item return active">   
+                    <span class="sprite" title="Return"></span>
+                </li>
+                <li class="sub-menu-item add active">  
+                    <span class="sprite" title="Add bookmark"></span>
+                </li>
+                <li class="sub-menu-item list-popup active">   
+                    <span class="sprite" title="Bookmark list"></span>
+                </li>
+            </ul></li>
+        <li class="main-menu-item note active">
+            <span class="sprite" title="Notes"></span>
+            <ul class="sub-menu" id="sub-menu-note"><li class="sub-menu-item add-note active">      
+                    <span class="sprite" title="Add Note"></span>
+                </li>
+                <li class="sub-menu-item add-attachment active">    
+                    <span class="sprite" title="Add Attachment"></span>
+                </li>
+            </ul></li>
+        <li class="main-menu-item mask active">
+            <span class="sprite" title="Mask"></span>
+        </li>
+        <li class="main-menu-item notepad active">
+            <span class="sprite" title="Notepad"></span>
+        </li>
+    </ul><div id="title-bar">
+        Appendices                    <span class="sprite answer-key-toggle" title="Answer Key"></span>
+                <span class="sprite zoom zoom-in" title="Zoom In"></span>
+        <div id="answer-key-nav">
+            <ul></ul></div>
+    </div>
+    
+</div>
+    
+
+ 
+    <noscript data-type="popup" data-id="video-popup"> 
+
+        <div class="popup video-popup">
+            <span class="sprite close-popup"></span>
+            <h2 class="popup-title">Videos</h2>
+
+            <div id="video-player-wrap">
+                <div id="video-player-placeholder"></div>
+                <div id="transcript-buttons" class="video hidden">
+                    <button id="toggle-transcript">Show transcript</button>
+                    <button id="transcript-highlight" class="sprite hidden"></button>
+                </div>
+            </div>
+            <div id="video-gallery-wrap">
+                <ul id="video-gallery"></ul></div>
+            <div id="transcript-wrap" class="hidden"></div>
+        </div>
+    </noscript> 
+
+    
+ 
+    <noscript data-type="popup" data-id="audio-popup"> 
+        <div class="popup audio-popup">
+                <span class="sprite close-popup"></span>
+            <h2 class="popup-title">Audios</h2>
+                <ul id="audio-gallery"><div class="audio-gallery-row">
+                                        </div>
+                </ul><div id="audio-player-wrap"></div>
+                <div id="transcript-buttons" class="audio hidden">
+                    <button id="toggle-transcript">Show transcript</button>
+                    <button id="transcript-highlight" class="sprite hidden"></button>
+                </div>
+                <div id="transcript-wrap" class="hidden"></div>
+        </div>
+    </noscript> 
+      
+    <noscript data-type="popup" data-id="flashcard-popup"> 
+<div class="popup flashcard-popup">
+        <span class="sprite close-popup"></span>
+    <h2 class="popup-title">Flashcards</h2>
+    
+    <div class="carousel">
+        <span class="sprite nav nav-prev enabled" id="prev-flashcard"></span>
+        <div class="carousel-content-wrap">
+            <ul class="carousel-content"></ul></div>
+        <span class="sprite nav nav-next enabled" id="next-flashcard"></span>
+    </div>
+</div>
+ 
+    </noscript> 
+  
+    
+    <noscript data-type="popup" data-id="link-popup"> 
+<div class="popup link-popup">
+        <span class="sprite close-popup"></span>
+    <h2 class="popup-title">Links</h2>
+    <ul id="list-link"><li class="link">
+                <a target="_blank" href="http://www.cambridgelms.org/main/p/splash">
+            Cambridge Learning Management System        </a>
+    </li>
+
+    <li class="link">
+                <a target="_blank" href="http://www.cambridge.org/cambridgeenglish/catalog/secondary/americanthink">
+            American Think website        </a>
+    </li>
+
+    <li class="link">
+                <a target="_blank" href="http://dictionary.cambridge.org/">
+            Cambridge Dictionary        </a>
+    </li>
+
+    <li class="link">
+                <a target="_blank" href="mailto:LMS.support@cambridge.org">
+            Customer Support        </a>
+    </li>
+    </ul><div class="buttons-wrap">
+        <button id="add-link-button" class="button">Add link</button>
+    </div>
+</div>
+ 
+    </noscript> 
+
+    <noscript data-type="dialog" id="new-link-dialog-template"> 
+        <div id="new-link-dialog">
+            Link name <br><input type="text" id="link-name" value=""><br>
+            Link address <br><input type="text" value="" id="link-address" placeholder="www."><br><div class="buttons-wrap">
+                <button id="new-link-button-accept" class="button">Accept</button>
+                <button id="new-link-button-cancel" class="button">Cancel</button>
+            </div>
+        </div>
+    </noscript>
+        
+
+     
+    <noscript data-type="popup" data-id="resource-popup"> 
+<div class="popup resource-popup">
+        <span class="sprite close-popup"></span>
+    <h2 class="popup-title">Resources</h2>
+    <ul><li class="resource">
+                <a target="_blank" href="resources/pdf/pp_help_guide_apr15.pdf">
+            Help Guide 
+        </a>
+    </li>
+
+ 
+    
+    <li class="resource">
+                <a target="_blank" href="resources/pdf/9781107599352emt_120_137.pdf">
+            Teacher's Edition Appendices 
+        </a>
+    </li>
+
+ 
+    
+    <li class="resource">
+                <a target="_blank" href="resources/pdf/9781107599352wbak_p138_166.pdf">
+            Workbook Answers 
+        </a>
+    </li>
+    </ul></div>
+ 
+    </noscript> 
+
+<noscript data-type="popup" data-id="pupil-popup"> 
+    <div class="popup pupil-popup ">
+        <h2 class="popup-title">Student's Book</h2>
+        <div class="carousel">
+            <span class="sprite  nav nav-prev enabled" id="prev-book-page"></span>
+            <div class="carousel-content-wrap">
+                <ul class="carousel-content"><li class="page-thumb" data-book="pupil" data-page-id="0abf05a6947e98f240afae51cdc76427">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_sb_p120_th.JvcfNRk5"><div class="page-number">
+                                Page 120                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="pupil" data-page-id="a7c6745c70cbae9f171f920fda55939c">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_sb_p121_th.JvcfNRk5"><div class="page-number">
+                                Page 121                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="pupil" data-page-id="c24d082ce132315bb2fdc9f0408cf738">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_sb_p122_th.JvcfNRk5"><div class="page-number">
+                                Page 122                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="pupil" data-page-id="9cadcf8a272b36b0be50dc0629a07060">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_sb_p123_th.JvcfNRk5"><div class="page-number">
+                                Page 123                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="pupil" data-page-id="a0912745037e420a5dcf2dd8bdbb2a85">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_sb_p124_th.JvcfNRk5"><div class="page-number">
+                                Page 124                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="pupil" data-page-id="bf2e218b7332a06c151f02ed2c02c0f3">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_sb_p125_th.JvcfNRk5"><div class="page-number">
+                                Page 125                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="pupil" data-page-id="516cbe22ab49de366ab400f22323deea">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_sb_p126_th.JvcfNRk5"><div class="page-number">
+                                Page 126                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="pupil" data-page-id="1e0e8b10bd41ce05a56bb675a9f603bc">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_sb_p127_th.JvcfNRk5"><div class="page-number">
+                                Page 127                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="pupil" data-page-id="372e7db20f22c27b78022056db3aeb30">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_sb_p128_th.JvcfNRk5"><div class="page-number">
+                                Page 128                            </div>
+                        </li>
+                                    </ul></div>
+            <span class="sprite  nav nav-next enabled" id="next-book-page"></span>
+        </div>
+    </div>
+</noscript>
+<noscript data-type="popup" data-id="activity-popup"> 
+    <div class="popup activity-popup">
+        <h2 class="popup-title">Workbook</h2>
+        <div class="carousel">
+            <span class="sprite  nav nav-prev enabled" id="prev-book-page"></span>
+            <div class="carousel-content-wrap">
+                <ul class="carousel-content"><li class="page-thumb" data-book="activity" data-page-id="45603769b9283f9b17c0645592942bf7">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p118_th.JvcfNRk5"><div class="page-number">
+                                Page 118                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="b9e8e8c47e5fba65bb50f9326005afe7">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p119_th.JvcfNRk5"><div class="page-number">
+                                Page 119                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="7bcd0ef22e21ca1e859e1bb8255e0e2e">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p120_th.JvcfNRk5"><div class="page-number">
+                                Page 120                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="b32355e2a6da0bf0a42b17a487788ef6">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p121_th.JvcfNRk5"><div class="page-number">
+                                Page 121                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="48a15e2ab3cb3cdd1f24e615a08b8705">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p122_th.JvcfNRk5"><div class="page-number">
+                                Page 122                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="376eebaca4df5f11d179739369628d38">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p123_th.JvcfNRk5"><div class="page-number">
+                                Page 123                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="9eaa548f8f8d43b5ee9cc442c8085c28">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p124_th.JvcfNRk5"><div class="page-number">
+                                Page 124                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="2cdbe52f900ef67fc4d73d445009654b">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p125_th.JvcfNRk5"><div class="page-number">
+                                Page 125                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="b87a237fd02252b98b1e2cc17e79aa29">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p126_th.JvcfNRk5"><div class="page-number">
+                                Page 126                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="c768d3e10b189c5c784867a64fbb7875">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p127_th.JvcfNRk5"><div class="page-number">
+                                Page 127                            </div>
+                        </li>
+                                                                    <li class="page-thumb" data-book="activity" data-page-id="fc7b6e7d8bb28f6a813418a4a88a7c5c">
+                            <span class="sprite page-bookmarked hidden"></span>
+                            <img src="resources/paginas/th_ae_l4_wb_p128_th.JvcfNRk5"><div class="page-number">
+                                Page 128                            </div>
+                        </li>
+                                    </ul></div>
+            <span class="sprite  nav nav-next enabled" id="next-book-page"></span>
+        </div>
+    </div>
+</noscript>
+<noscript data-type="popup" data-id="bookmark-list-popup"> 
+    <div class="popup bookmark-list-popup">
+        <span class="sprite close-popup"></span>
+        <h2 class="popup-title">Bookmarks</h2>
+        <div id="bookmark-list">
+
+        </div>
+    </div>
+</noscript>
+
+
+    <div id="popupView" class="ntx-popup"></div>
+    <div id="pageView" class="content" touch-action="none" data-trans-out-forward="fadeOut" data-trans-out-rewind="fadeOut" data-trans-in="fadeIn"></div>
+    
+ <noscript data-page-title="sb_p120" data-page-number="120" data-type="content" data-book="pupil" data-page-id="0abf05a6947e98f240afae51cdc76427">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+        
+
+<div class="resources-tab left" style="top : 215px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="262ab2b977390a3675c9da12339b547d" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk07_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 320px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="9e90eda7ca0fd196c936c71300dfcc6a" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk08_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 400px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="b0ad5163001a1e1dc91dfdbdf0e3c7d7" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk13_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 580px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="7975aa40d19f480a009d6c9c7347d3b6" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk14_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 655px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="6144af5baefbad6750bfcc22d494efc1" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk18_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 200px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="34eb437153aab14d4a3abf8a3a42b93f" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk23_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 340px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="d07dfc74ff774f8eaf57e6a2272cf8d4" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk24_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 485px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="d26490376347d67242561cd95e2b8eeb" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk29_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 560px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="e98518ffb86f5ea176dc1a9f2e54d3b8" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk30_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 640px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="8e5d4051e411576d641bbce1aa323de4" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk33_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 800px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="ce640131ca666f410ad0000826919404" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk34_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 780px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="5b2752392732c0a4e1d628998735bd3b" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd01_trk19_poly.a2fWF5NXu">
+                            </div>
+            </div>        
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_sb_p120.JvcfNRk5"><canvas id="page-canvas-0abf05a6947e98f240afae51cdc76427" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="1" data-book="pupil" data-color="" data-page-id="0abf05a6947e98f240afae51cdc76427" data-answer-key-id="df857ef10c2d14b67bf6574e5128d066" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 1</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>1.1</strong></p> <p>1 /ɑɪ/</p> <p>2 /oʊ/</p> <p>3 /eɪ/</p> <p>4 /ɑʊ/</p> <p>5 /ɔɪ/</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="2" data-book="pupil" data-color="#d63149" data-page-id="0abf05a6947e98f240afae51cdc76427" data-answer-key-id="e47aac38a344f74716a787329ddc05b7" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 2</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>2.2</strong></p> <p>1 primary</p> <p>2 secondary</p> <p>3 particle</p> <p>4 verb</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="3" data-book="pupil" data-color="#AFC138" data-page-id="0abf05a6947e98f240afae51cdc76427" data-answer-key-id="0fe89a09b3ece44b3af308eb2df51952" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 3</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>3.2</strong></p> <p>They are used for emphasis to highlight the word or phrase that follows them.</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="4" data-book="pupil" data-color="#D6C12A" data-page-id="0abf05a6947e98f240afae51cdc76427" data-answer-key-id="e95ce448323dae95f89c45bb049b3513" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 4</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>4.1</strong></p> <p>Some are silent: <em>thought</em>, <em>through</em>, <em>brought</em>, <em>right</em>. Some are pronounced /f/: <em>laugh</em>, <em>enough</em>.</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="5" data-book="pupil" data-color="#a589bf" data-page-id="0abf05a6947e98f240afae51cdc76427" data-answer-key-id="34283bec37aad8f8abbe7c8bb42901de" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 5</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>5.1</strong></p> <p>The words in blue share the /ə/ sound.</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="6" data-book="pupil" data-color="" data-page-id="0abf05a6947e98f240afae51cdc76427" data-answer-key-id="98f648f82f43f85984b8fcc5f4c40944" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 6</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>6.2</strong></p> <p>1 can’t</p> <p>2 couldn’t</p> <p>3 wouldn’t</p> <p>4 haven’t</p> <p>5 didn’t</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="sb_p121" data-page-number="121" data-type="content" data-book="pupil" data-page-id="a7c6745c70cbae9f171f920fda55939c">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+        
+
+<div class="resources-tab left" style="top : 105px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="bcffed49990127197de2c82d9658e85f" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk06_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 320px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="94928fa44393f9eb1d7a3cbc31c2931f" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk07_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 480px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="b57d0fdf52eca83b962dd657487e8bf8" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk11_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 510px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="dd904fb083521e7836ad8f67f3ac74f9" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk28_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 100px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="6d42542f61bdbeee20b45de1d5a40b56" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk20_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 270px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="a04399edaec2972170994c5639a77504" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk21_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 355px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="f91c2e476173616bcd977c1ed8c241cd" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk27_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 630px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="045f17c15670ca3cde7b870ed5299634" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk34_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 585px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="ecf74caaa0b8562d4a7c9b44a0fcc790" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk12_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 660px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="e364a4a5a6aeffb280f977a7b564dfb4" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk15_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 800px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="95244bdd56194ddc25dc784bb500f39f" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk16_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 710px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="f025b498fd7931e8e4d588d82e7ad1a8" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinksb4_cd02_trk35_poly.a2fWF5NXu">
+                            </div>
+            </div>        
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_sb_p121.JvcfNRk5"><canvas id="page-canvas-a7c6745c70cbae9f171f920fda55939c" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="7" data-book="pupil" data-color="" data-page-id="a7c6745c70cbae9f171f920fda55939c" data-answer-key-id="ccf02f26f39d5d718ed499b22583f557" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 7</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>7.2 </strong></p> <p>The intonation goes down gently to the mid-point of the phrase, then rises towards the end:</p> <p>don’t let it ↘ get you down ↗</p> <p>look on the ↘ bright side ↗</p> <p>It’ll be ↘ all right! ↗</p> <p>I know you can ↘ do it ↗</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="8" data-book="pupil" data-color="#d63149" data-page-id="a7c6745c70cbae9f171f920fda55939c" data-answer-key-id="5b614371b71783616564d1f3f6cda6c8" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 8</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>8.2</strong></p> <p>The /v/ sound is only pronounced in <em>should’ve</em> because it’s the only one followed by a vowel.</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="9" data-book="pupil" data-color="#afc138" data-page-id="a7c6745c70cbae9f171f920fda55939c" data-answer-key-id="f4d861f31e99c5579a108cf11fa54572" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 9</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>9.2</strong></p> <p>1 kitten</p> <p>2 rotten</p> <p>3 bitten</p> <p>4 mitten</p> <p>5 written</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="10" data-book="pupil" data-color="#D6C12A" data-page-id="a7c6745c70cbae9f171f920fda55939c" data-answer-key-id="b751828eb25c92c6f270c2b26aea8ddf" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 10</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>10.2 </strong></p> <p>The /h/ sound is omitted in an unstressed word following another word ending in a consonant: <em>hurt <u>her</u> feelings</em>; <em>said <u>he</u> didn’t</em>; <em>like <u>her</u> new</em>; <em>Did <u>he</u> mean</em>; <em>upset <u>her</u></em>.</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="11" data-book="pupil" data-color="#a589bf" data-page-id="a7c6745c70cbae9f171f920fda55939c" data-answer-key-id="1fb0cb548657fb283018ca330ed3373a" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 11</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>11.2</strong></p> <p>have <u><strong>visited</strong></u>, <u><strong>might</strong></u> have, <u><strong>may</strong></u> have, <u><strong>could</strong></u> be, our <u><strong>town</strong></u></p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="12" data-book="pupil" data-color="" data-page-id="a7c6745c70cbae9f171f920fda55939c" data-answer-key-id="a777641f9f3c6e32cb1e48ad537756ed" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 12</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>12.2</strong></p> <p>1 pedal</p> <p>2 petal</p> <p>3 medal</p> <p>4 metal</p> <p>5 matter</p></div>
+
+<div class="answer-paragraph ">
+        	 <p><strong>12.3</strong></p> <p>Both letters are pronounced as /t/ a sound/, a sound that is essentially a shortened /d/.</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="sb_p122" data-page-number="122" data-type="content" data-book="pupil" data-page-id="c24d082ce132315bb2fdc9f0408cf738">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_sb_p122.JvcfNRk5"><canvas id="page-canvas-c24d082ce132315bb2fdc9f0408cf738" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="1" data-book="pupil" data-color="" data-page-id="c24d082ce132315bb2fdc9f0408cf738" data-answer-key-id="79dd32a3352666e4931107c25d894f95" data-title="Exercise">
+             <div class="statement">
+        	 <p><b>Verb patterns</b></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 wanted to go</p> <p>2 enjoy wandering</p> <p>3 (correct)</p> <p>4 manage to complete</p> <p>5 (correct)</p> <p>6 had hoped to reach</p> <p>7 (correct)</p> <p>8 (correct)</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="1" data-book="pupil" data-color="#C92824" data-page-id="c24d082ce132315bb2fdc9f0408cf738" data-answer-key-id="c512cd1441e1860f8cae641f08804ab3" data-title="Exercise">
+             <div class="statement">
+        	 <p><i><b>remember</b></i><b>, </b><i><b>try</b></i><b>, </b><i><b>stop</b></i><b>, </b><i><b>regret</b></i><b> and </b><i><b>forget</b></i></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 to buy</p> <p>2 to get</p> <p>3 climbing</p> <p>4 to climb</p> <p>5 studying</p> <p>6 going</p> <p>7 to complete</p> <p>8 to inform</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="2" data-book="pupil" data-color="" data-page-id="c24d082ce132315bb2fdc9f0408cf738" data-answer-key-id="9e444ec4adaf861722177c681f1d5e1f" data-title="Exercise">
+             <div class="statement">
+        	 <p><i><b>that</b></i><b> and </b><i><b>which</b></i><b> in relative clauses</b></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 c The grey whale is the animal <u>that</u> swims about 18,000 km every year.</p> <p>2 e Domenico Lucano had an idea <u>that</u> saved his village.</p> <p>3 a Our teacher always praises us when we’ve done well on a test, <u>which</u> helps give us confidence.</p> <p>4 f I spoke to him using Italian, <u>which</u> I had learned while working in Rome.</p> <p>5 d Elana has decided to live abroad, <u>which</u> I think is very brave of her.</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="sb_p123" data-page-number="123" data-type="content" data-book="pupil" data-page-id="9cadcf8a272b36b0be50dc0629a07060">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_sb_p123.JvcfNRk5"><canvas id="page-canvas-9cadcf8a272b36b0be50dc0629a07060" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="2" data-book="pupil" data-color="#C92824" data-page-id="9cadcf8a272b36b0be50dc0629a07060" data-answer-key-id="f365f6d4dff5b06a39740a2f031f7cd4" data-title="Exercise">
+             <div class="statement">
+        	 <p><strong>Relative pronouns</strong></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 The pedestrians who/that crossed the road had to run to avoid being hit by the car.</p> <p>2 (correct)</p> <p>3 They went through a bad time that lasted a few hours.</p> <p>4 Who is the man who/that is waving at us?</p> <p>5 (correct)</p> <p>6 The Tuareg are the people who/that regularly cross national borders.</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="3" data-book="pupil" data-color="" data-page-id="9cadcf8a272b36b0be50dc0629a07060" data-answer-key-id="0de3f4b4f2aa409b0dc5c1e08d8da481" data-title="Exercise">
+             <div class="statement">
+        	 <p><strong><em>much</em> vs. <em>many</em></strong></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 many (children)</p> <p>2 much (time)</p> <p>3 (knows) much</p> <p>4 many (ideas)</p> <p>5 much (time)</p> <p>6 much (more)</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="3" data-book="pupil" data-color="#C92824" data-page-id="9cadcf8a272b36b0be50dc0629a07060" data-answer-key-id="deb63b1c5cc0bd315cb0ac1858efcb19" data-title="Exercise">
+             <div class="statement">
+        	 <p><em><b>most</b></em></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 (correct)</p> <p>2 (correct)</p> <p>3 (correct)</p> <p>4 Sally tried on a few outfits, but most of them were too big for her.</p> <p>5 It would be interesting to know if most people agreed with Amy Chua’s ideas.</p> <p>6 Were most of your old school friends at the reunion?</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="4" data-book="pupil" data-color="" data-page-id="9cadcf8a272b36b0be50dc0629a07060" data-answer-key-id="2df7632cb271552a3d49c281be0c944e" data-title="Exercise">
+             <div class="statement">
+        	 <p><strong><em>used to</em> vs. <em>would</em></strong></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 used to</p> <p>2 used to</p> <p>3 used / would</p> <p>4 used to / would</p> <p>5 used to</p> <p>6 used to</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="sb_p124" data-page-number="124" data-type="content" data-book="pupil" data-page-id="a0912745037e420a5dcf2dd8bdbb2a85">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_sb_p124.JvcfNRk5"><canvas id="page-canvas-a0912745037e420a5dcf2dd8bdbb2a85" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="5" data-book="pupil" data-color="" data-page-id="a0912745037e420a5dcf2dd8bdbb2a85" data-answer-key-id="734c5f9e2043b0c9d1858e858ef82fa4" data-title="Exercise">
+             <div class="statement">
+        	 <p><em><strong>should</strong></em></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 b</p> <p>2 a</p> <p>3 a</p> <p>4 b</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="6" data-book="pupil" data-color="" data-page-id="a0912745037e420a5dcf2dd8bdbb2a85" data-answer-key-id="d57e51a75e74d5fbd2e5a2eb126ecc97" data-title="Exercise">
+             <div class="statement">
+        	 <p><strong>Comparatives</strong></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 harder</p> <p>2 best</p> <p>3 happiest</p> <p>4 higher</p> <p>5 hardest</p> <p>6 better</p> <p>7 highest</p> <p>8 happier</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="6" data-book="pupil" data-color="#C92824" data-page-id="a0912745037e420a5dcf2dd8bdbb2a85" data-answer-key-id="325accdc1abbcea009d1eb5e097fba66" data-title="Exercise">
+             <div class="statement">
+        	 <p><strong>Linkers of contrast</strong></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><b>Possible answers</b></p> <p>1 Even though she confessed to the crime, the police didn’t arrest her. Despite/In spite of confessing to the crime, the police didn’t arrest her.</p> <p>2 We made an inquiry about the delivery. Despite this, no one got back to us. We made an inquiry about the delivery. However/Nevertheless/Nonetheless, no one got back to us.</p> <p>3 They made a complaint about the food. Nevertheless, the chef didn’t apologize. Despite/In spite of the fact that they made a complaint about the food, the chef didn’t apologize. Although they made a complaint about the food, the chef didn’t apologize.</p> <p>4 The children took the move to the city well even though/though/although they had been happy living in the town. The children took the move to the city well despite having been happy living in the town / despite the fact that they had been happy living in the town.</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="7" data-book="pupil" data-color="" data-page-id="a0912745037e420a5dcf2dd8bdbb2a85" data-answer-key-id="4c982c48ef7e08004c43205ef86de3a7" data-title="Exercise">
+             <div class="statement">
+        	 <p><b>Future continuous</b></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 (correct)</p> <p>2 I’ll be seeing you sometime over the weekend, so I’ll show you then.</p> <p>3 (correct)</p> <p>4 I’ll come to the airport to pick you up. I’ll be waiting for you at arrivals.</p> <p>5 This time next week they’ll be lying on a beach relaxing.</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="sb_p125" data-page-number="125" data-type="content" data-book="pupil" data-page-id="bf2e218b7332a06c151f02ed2c02c0f3">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_sb_p125.JvcfNRk5"><canvas id="page-canvas-bf2e218b7332a06c151f02ed2c02c0f3" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="8" data-book="pupil" data-color="" data-page-id="bf2e218b7332a06c151f02ed2c02c0f3" data-answer-key-id="c3a5d21a9a6d43e96fdc0931744a6e1d" data-title="Exercise">
+             <div class="statement">
+        	 <p><em><b>would</b></em></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 If they had checked the calculations, they would have realized their mistake. (would)</p> <p>2 The meal wouldn’t have turned out so well if you hadn’t lent me your cookbook. (wouldn’t)</p> <p>3 She’ll do it provided that we help her. (would)</p> <p>4 If you don’t wash your hands, you might get an infection. (would)</p> <p>5 The cloth wouldn’t have ripped it if had been stronger. (would)</p> <p>6 It won’t be a problem as long as you arrive on time. (would)</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="9" data-book="pupil" data-color="" data-page-id="bf2e218b7332a06c151f02ed2c02c0f3" data-answer-key-id="875c76d61096fdefd54c743dde865f85" data-title="Exercise">
+             <div class="statement">
+        	 <p><i><b>wish</b></i></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 wishes</p> <p>2 hope</p> <p>3 wants</p> <p>4 wish</p> <p>5 hopes</p> <p>6 hope</p> <p>7 hope</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="9" data-book="pupil" data-color="#C92824" data-page-id="bf2e218b7332a06c151f02ed2c02c0f3" data-answer-key-id="c5dc532a0adeb36f5dfde0ab205f5fe0" data-title="Exercise">
+             <div class="statement">
+        	 <p><em><strong>I wish / If only</strong></em></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 c</p> <p>2 f</p> <p>3 g</p> <p>4 a</p> <p>5 d</p> <p>6 h</p> <p>7 e</p> <p>8 b</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="sb_p126" data-page-number="126" data-type="content" data-book="pupil" data-page-id="516cbe22ab49de366ab400f22323deea">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_sb_p126.JvcfNRk5"><canvas id="page-canvas-516cbe22ab49de366ab400f22323deea" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="10" data-book="pupil" data-color="" data-page-id="516cbe22ab49de366ab400f22323deea" data-answer-key-id="a3f526b5e9676b081ed2a4ec6808a633" data-title="Exercise">
+             <div class="statement">
+        	 <p><strong>Reported speech</strong></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 Simon asked me if I (had) remembered to pass on the message to the class. (“Did you remember to pass on the message to the class?”)</p> <p>2 Sandra asked how efficiently the machine worked. (“How efficiently does the machine work?”)</p> <p>3 The students asked the speaker how big the impact of war had been. (“How big was the impact of war?”)</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="11" data-book="pupil" data-color="" data-page-id="516cbe22ab49de366ab400f22323deea" data-answer-key-id="bf171a618bbb810904b66621c4120718" data-title="Exercise">
+             <div class="statement">
+        	 <p><strong>Cause and effect linkers</strong></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 Due to</p> <p>2 As a result</p> <p>3 because of</p> <p>4 consequently</p> <p>5 so</p> <p>6 because of</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="12" data-book="pupil" data-color="" data-page-id="516cbe22ab49de366ab400f22323deea" data-answer-key-id="fca50144bb0608c31b92dd10382a8338" data-title="Exercise">
+             <div class="statement">
+        	 <p><strong><em>been</em> and <em>being</em></strong></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p>1 being</p> <p>2 being</p> <p>3 been</p> <p>4 been</p> <p>5 being</p> <p>6 been</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="sb_p127" data-page-number="127" data-type="content" data-book="pupil" data-page-id="1e0e8b10bd41ce05a56bb675a9f603bc">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_sb_p127.JvcfNRk5"><canvas id="page-canvas-1e0e8b10bd41ce05a56bb675a9f603bc" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="sb_p128" data-page-number="128" data-type="content" data-book="pupil" data-page-id="372e7db20f22c27b78022056db3aeb30">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_sb_p128.JvcfNRk5"><canvas id="page-canvas-372e7db20f22c27b78022056db3aeb30" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p118" data-page-number="118" data-type="content" data-book="activity" data-page-id="45603769b9283f9b17c0645592942bf7">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+        
+
+<div class="resources-tab left" style="top : 405px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="f7f291e14536912856701d6086368281" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk03_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 240px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="5beaa30a9240ba5f34eb9fd519decd04" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk09_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 780px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="b8e2dce5deb7e5abed5fe3504f53a9b7" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk05_poly.a2fWF5NXu">
+                            </div>
+            </div>        
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p118.JvcfNRk5"><canvas id="page-canvas-45603769b9283f9b17c0645592942bf7" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="1" data-book="activity" data-color="" data-page-id="45603769b9283f9b17c0645592942bf7" data-answer-key-id="e03c60992ca51a764f4de76046d33e62" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 1</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>1.1</strong></p> <p>/eɪ/: ate, straight, wait, weight</p> <p>/aɪ/: climb, decide, height, high</p> <p>/oʊ/: although, hole, know, tiptoe</p> <p>/aʊ/: allow, how, loud, shout</p> <p>/ɔɪ/: boil, enjoy, join, noise</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="2" data-book="activity" data-color="#d63149" data-page-id="45603769b9283f9b17c0645592942bf7" data-answer-key-id="c7e1495c11e684c1719fbb97a319f479" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 2</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>2.1</strong></p> <p>The phrasal verbs are:</p> <p>1 picked up</p> <p>2 turned out</p> <p>3 ran into</p> <p>4 hang out with</p> <p> </p> <p>The stressed words are:</p> <p>1 pick; up</p> <p>2 out; turn</p> <p>3 into; ran</p> <p>4 hang; out</p> <p>The verb is always stressed when it isn’t part of a phrasal verb.</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="3" data-book="activity" data-color="#afc036" data-page-id="45603769b9283f9b17c0645592942bf7" data-answer-key-id="88ade8a72b8823653326519d3f15bd82" data-title="Exercise">
+             <div class="statement">
+        	 <p><strong>Unit 3</strong></p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>3.1</strong></p> <p>1 John gets along <u>so</u> well with his parents.</p> <p>2 We had <u>such</u> a great time on vacation!</p> <p>3 It may not seem like it, but he <u>does</u> like you.</p> <p>4 I didn’t pass the test – but I <u>did study</u> hard.</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p119" data-page-number="119" data-type="content" data-book="activity" data-page-id="b9e8e8c47e5fba65bb50f9326005afe7">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+        
+
+<div class="resources-tab left" style="top : 340px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="6bae24c546b174e72ddabf271c07deea" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk12_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 740px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="7e27db34d530aee6c938134daf813647" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk15_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 230px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="38e8026ff43af38cf42677779725c137" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk18_poly_01.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 310px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="a338034efea135f35848d473f4093c63" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk21_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 515px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="aff6fb1e40359416f291f4e7fa26a64e" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk21_poly.a2fWF5NXu">
+                            </div>
+            </div>        
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p119.JvcfNRk5"><canvas id="page-canvas-b9e8e8c47e5fba65bb50f9326005afe7" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="4" data-book="activity" data-color="" data-page-id="b9e8e8c47e5fba65bb50f9326005afe7" data-answer-key-id="b42dd5ee3e14321dfd5f54a5843161ec" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 4</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>4.1</strong></p> <p><em>gh</em> silent: although, brought, caught, daughter, fight, height, high, light, straight, thought, through, weigh</p> <p><em>gh</em> pronounced /f/: cough, enough, laugh, tough</p> <p><em>gh</em> pronounced /g/: ghost</p></div>
+
+<div class="answer-paragraph ">
+        	 <p><strong>4.3</strong></p> <p>b laugh – 1 half</p> <p>c enough – 6 stuff</p> <p>d through – 9 you</p> <p>e ghost – 8 toast</p> <p>f high – 5 buy</p> <p>g straight – 2 late</p> <p>h height – 11 white</p> <p>i weigh – 4 play</p> <p>j brought – 7 taught</p> <p>k daughter – 10 water</p> <p>l cough – 3 off</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="5" data-book="activity" data-color="#C92824" data-page-id="b9e8e8c47e5fba65bb50f9326005afe7" data-answer-key-id="4fbe17a7eeca5eaacef6d970f6c691ce" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 5</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>5.1</strong></p> <p>1 a</p> <p>2 the</p> <p>3 to</p> <p>4 a</p></div>
+
+<div class="answer-paragraph ">
+        	 <p><strong>5.3 </strong></p></div>
+
+<div class="answer hidden">
+    <img src="resources/paginas/wb_p119_5_3.JvcfNRk5"></div>            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="6" data-book="activity" data-color="#AFC138" data-page-id="b9e8e8c47e5fba65bb50f9326005afe7" data-answer-key-id="e1814d62e17ad750dfa50227981db209" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 6</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>6.1</strong></p> <p>1 can’t</p> <p>2 didn’t</p> <p>3 shouldn’t</p> <p>4 couldn’t</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="7" data-book="activity" data-color="#D6C12A" data-page-id="b9e8e8c47e5fba65bb50f9326005afe7" data-answer-key-id="518b799afe3ceac865dfe2b923e19c82" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 7</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>7.1</strong></p> <p>Interested: 1, 2, and 4; Uninterested: 3</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p120" data-page-number="120" data-type="content" data-book="activity" data-page-id="7bcd0ef22e21ca1e859e1bb8255e0e2e">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+        
+
+<div class="resources-tab left" style="top : 350px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="42057488dcbbf050d50b889ac55615b8" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk22_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab left" style="top : 590px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="a6034ab7eab40f1caa23b4f9417c2ba1" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk26_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 110px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="51d8c23fc245c0535c2ffcb49e27ca42" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk29_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 235px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="7b884b6b862711b0a33f18b37e0088b0" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk29_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 350px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="4e0a4139bf64e46ceb26d73e5f0b1fa5" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk32_poly.a2fWF5NXu">
+                            </div>
+            </div>
+
+<div class="resources-tab right" style="top : 660px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="df57088977b19c6706a57e32f47429ad" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk32_poly.a2fWF5NXu">
+                            </div>
+            </div>        
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p120.JvcfNRk5"><canvas id="page-canvas-7bcd0ef22e21ca1e859e1bb8255e0e2e" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="8" data-book="activity" data-color="" data-page-id="7bcd0ef22e21ca1e859e1bb8255e0e2e" data-answer-key-id="ae9a2e2da431c95edc7df82986da3520" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 8</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>8.1</strong></p> <p>In questions 1, 2, and 4 the contractions are pronounced /’kʊdǝ/, /’ʃʊdǝ/, and /’wʊdǝ/.</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="9" data-book="activity" data-color="#C92824" data-page-id="7bcd0ef22e21ca1e859e1bb8255e0e2e" data-answer-key-id="f836a35b25f1f992dcc9a007f0ea1d30" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 9</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>9.1</strong></p> <p>1 rotten</p> <p>2 kitten</p> <p>3 mitten</p> <p>4 button</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="10" data-book="activity" data-color="#afc036" data-page-id="7bcd0ef22e21ca1e859e1bb8255e0e2e" data-answer-key-id="4eb85ec42802442e9cf0392fb13a884c" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 10</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>10.1</strong></p> <p>Hugo was a hairdresser in a hotel. Harry went to <s>h</s>im for a haircut. Hugo spent an <s>h</s>our cutting Harry’s hair. Harry thought the haircut was horrible, and <s>h</s>e wasn’t happy. He decided to be <s>h</s>onest and tell Hugo how <s>h</s>e felt. He didn’t want to pay for <s>h</s>is haircut.</p></div>
+
+<div class="answer-paragraph ">
+        	 <p><strong>10.3</strong></p> <p>The two words in the story where the letter <em>h</em> is always silent are <strong><em>hour</em> </strong>and <em><strong>honest</strong></em> (there are very few words like this).</p></div>
+            </div>
+        </noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="11" data-book="activity" data-color="#D6C12A" data-page-id="7bcd0ef22e21ca1e859e1bb8255e0e2e" data-answer-key-id="8ab738626c7e318f86923689c540c772" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 11</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>11.1</strong></p> <p>Likely: 1B, 2A, 3A;</p> <p>Unlikely: 1A, 2B, 3B</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p121" data-page-number="121" data-type="content" data-book="activity" data-page-id="b32355e2a6da0bf0a42b17a487788ef6">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+        
+
+<div class="resources-tab left" style="top : 200px;">
+	
+            <div class="sprite icon-toggle"></div>
+            
+
+    
+                        <div id="5d134fa80533378500c6c9e462d52b9a" class="sprite audio-resource" accesskey="" title="Audio" data-audio-src="resources/audio_cd/amthinkwb4_trk36_poly.a2fWF5NXu">
+                            </div>
+            </div>        
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p121.JvcfNRk5"><canvas id="page-canvas-b32355e2a6da0bf0a42b17a487788ef6" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+                  
+            <noscript data-type="answer-key" data-active="true" data-number="12" data-book="activity" data-color="" data-page-id="b32355e2a6da0bf0a42b17a487788ef6" data-answer-key-id="42d61bc4098bc711f53383db32bfbcd1" data-title="Exercise">
+             <div class="statement">
+        	 <p>Unit 12</p></div>
+
+
+
+
+ 
+            <div class="answers">
+                
+<div class="answer-paragraph ">
+        	 <p><strong>12.1</strong></p> <p>1 bidder</p> <p>2 petal</p> <p>3 medal</p> <p>4 madder</p></div>
+            </div>
+        </noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p122" data-page-number="122" data-type="content" data-book="activity" data-page-id="48a15e2ab3cb3cdd1f24e615a08b8705">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p122.JvcfNRk5"><canvas id="page-canvas-48a15e2ab3cb3cdd1f24e615a08b8705" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p123" data-page-number="123" data-type="content" data-book="activity" data-page-id="376eebaca4df5f11d179739369628d38">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p123.JvcfNRk5"><canvas id="page-canvas-376eebaca4df5f11d179739369628d38" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p124" data-page-number="124" data-type="content" data-book="activity" data-page-id="9eaa548f8f8d43b5ee9cc442c8085c28">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p124.JvcfNRk5"><canvas id="page-canvas-9eaa548f8f8d43b5ee9cc442c8085c28" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p125" data-page-number="125" data-type="content" data-book="activity" data-page-id="2cdbe52f900ef67fc4d73d445009654b">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p125.JvcfNRk5"><canvas id="page-canvas-2cdbe52f900ef67fc4d73d445009654b" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p126" data-page-number="126" data-type="content" data-book="activity" data-page-id="b87a237fd02252b98b1e2cc17e79aa29">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p126.JvcfNRk5"><canvas id="page-canvas-b87a237fd02252b98b1e2cc17e79aa29" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p127" data-page-number="127" data-type="content" data-book="activity" data-page-id="c768d3e10b189c5c784867a64fbb7875">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p127.JvcfNRk5"><canvas id="page-canvas-c768d3e10b189c5c784867a64fbb7875" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+
+ <noscript data-page-title="wb_p128" data-page-number="128" data-type="content" data-book="activity" data-page-id="fc7b6e7d8bb28f6a813418a4a88a7c5c">
+    
+    <span class="sprite nav-button" id="nav-prev"></span>
+    <div class="content-image-wrap" data-original-width="630">
+                
+        <div class="image-wrap">
+            <div class="draggable-image-wrap">
+                <img class="content-image" src="resources/paginas/th_ae_l4_wb_p128.JvcfNRk5"><canvas id="page-canvas-fc7b6e7d8bb28f6a813418a4a88a7c5c" class="page-canvas" width="630" height="801"></canvas></div>
+        </div>
+    </div>
+    <span class="sprite nav-button" id="nav-next"></span>
+
+
+    
+	</noscript>
+            
+        
+ 
+        
+    <div id="notepad-container" touch-action="none">
+        <canvas id="notepad-canvas-1" class="notepad-canvas"></canvas><canvas id="notepad-canvas-2" class="notepad-canvas"></canvas><canvas id="notepad-canvas-3" class="notepad-canvas"></canvas><span class="sprite close-popup"></span>
+        <div id="notepad-breadcrumb">
+            <span class="current-page">1</span> of 3
+        </div>
+        <span class="sprite nav-button active" id="notepad-nav-prev"></span>
+        <span class="sprite nav-button active" id="notepad-nav-next"></span>
+    </div>
+    <div id="draw-toolbar" class="dragable expanded active">
+        <div class="sprite toggle"></div>
+        <div class="draw-toolbar-content">
+            <div class="sprite drag"></div>
+            <div id="draw-tools-wrap">
+                <div class="sprite draw-tool pointer" data-tool="pointer" title=""></div>
+                <div class="sprite draw-tool pencil" data-tool="pencil" title="Pen">
+                    <div class="submenu pencil">
+                        <div class="submenu-item pencil-stroke small" data-size="6"></div>
+                        <div class="submenu-item pencil-stroke default" data-size="12"></div>
+                        <div class="submenu-item pencil-stroke big" data-size="40"></div>
+                    </div>
+                </div>
+                <div class="sprite draw-tool marker" data-tool="marker" title="Highlighter">
+                    <div class="submenu marker">
+                        <div class="submenu-item marker-stroke small" data-size="6"></div>
+                        <div class="submenu-item marker-stroke default" data-size="12"></div>
+                        <div class="submenu-item marker-stroke big" data-size="40"></div>
+                    </div>
+                </div>
+                <div class="sprite draw-tool rubber" data-tool="rubber" title="Eraser">
+                    <div class="submenu rubber">
+                        <div class="sprite submenu-item clear-all"></div>
+                        <div class="sprite submenu-item clear-line"></div>
+                    </div>
+                </div>
+                <div class="sprite draw-tool palette" data-tool="palette" title="Colour">
+                    <div class="submenu palette">
+                        <div class="submenu-item color" data-color="#fff" style="background-color:#fff"></div>
+                        <div class="submenu-item color" data-color="#000" style="background-color:#000"></div>
+                        <div class="submenu-item color" data-color="#ec6f34" style="background-color:#ec6f34"></div>
+                        <div class="submenu-item color" data-color="#EC1E24" style="background-color:#EC1E24"></div>
+                        <div class="submenu-item color" data-color="#FCF204" style="background-color:#FCF204"></div>
+                        <div class="submenu-item color" data-color="#3CB64C" style="background-color:#3CB64C"></div>
+                        <div class="submenu-item color" data-color="#04AEEC" style="background-color:#04AEEC"></div>
+                        <div class="submenu-item color" data-color="#242264" style="background-color:#242264"></div>
+                        <div class="submenu-item color" data-color="#951D87" style="background-color:#951D87"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="item-container">
+        <span class="sprite close-item-container"></span>
+        <div id="item-container-placeholder"></div>
+    </div>
+
+    <div id="activity-overlay" class="hidden">
+        <div id="activity-placeholder"></div>
+        <span class="sprite close-activity"></span>
+    </div>
+
+    <div id="audio-resource-player" class="hidden">
+        <div class="header">
+            <span class="sprite drag"></span>
+            <span class="sprite close"></span>
+        </div>
+        <div class="body">
+            <div id="audio-player-wrap"></div>
+            <div id="transcript-buttons" class="audio">
+                <button id="toggle-transcript">Show transcript</button>
+                <button id="transcript-highlight" class="sprite hidden"></button>
+            </div>
+            <div id="transcript-wrap" class="hidden"></div>
+        </div>
+    </div>
+
+    <div id="answer-key-widget" class="hidden">
+        <div class="header">
+            <span class="sprite key"></span>
+            <span class="sprite close"></span>
+            <span class="sprite toggle"></span>
+        </div>
+        <div class="body">
+        </div>
+        <div class="footer">
+            <button id="show-all-keys" class="button button-small active">Show all</button>
+            <button id="next-key" class="button button-small active">Next Item</button>
+            <button id="prev-key" class="button button-small active">Last Item</button>
+        </div>
+    </div>
+
+    <input type="file" class="hidden" id="attachment-upload"></div>
+<div id="dialog-overlay" class="hidden">
+    <div id="dialog-placeholder"></div>
+</div>
+
+
+
+<noscript data-type="dialog" id="delete-note-dialog-template">
+    <div id="delete-note-dialog">
+        Are you sure that you want to delete this note? <br><div class="buttons-wrap">
+            <button id="delete-note-button-accept" class="button">Yes</button>
+            <button id="delete-note-button-cancel" class="button">No</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="delete-attachment-dialog-template">
+    <div id="delete-attachment-dialog">
+        Are you sure that you want to delete this attachment? <br><div class="buttons-wrap">
+            <button id="delete-attachment-button-accept" class="button">Yes</button>
+            <button id="delete-attachment-button-cancel" class="button">No</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="attachment-file-size-exceded-dialog-template">
+    <div id="delete-note-dialog">
+        Max file size exceded (1.5Mb)<br><div class="buttons-wrap">
+            <button id="generic-button-accept" class="button">Ok</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="attachment-file-size-exceded-dialog-template">
+    <div id="delete-note-dialog">
+        Unexpected error saving your file. Filoe too large?<br><div class="buttons-wrap">
+            <button id="generic-button-accept" class="button">Ok</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="attachment-database-error-dialog-template">
+    <div id="delete-note-dialog">
+        Error accessing local database. Please try again<br><div id="custom-html-placeholder"></div>
+        <div class="buttons-wrap">
+            <button id="generic-button-accept" class="button">Ok</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript data-type="dialog" id="attachment-not-supported-dialog-template">
+    <div id="delete-note-dialog">
+        Attachment functionality is not supported on this device.<br><div id="custom-html-placeholder"></div>
+        <div class="buttons-wrap">
+            <button id="generic-button-accept" class="button">Ok</button>
+        </div>
+    </div>
+</noscript>
+
+<noscript id="audio-player-template">
+    <div class="media presentationPlus ">
+        <div class="media-body">
+                        <div class="netex-audio-player" data-audio-swf-url="./netexAudio.swf" data-audio-player-id="audio_">
+                <div class="netex-audio-container">
+                    <audio preload="none"><source src="" type="audio/ogg"></source></audio></div>
+                <div class="netex-audio-controls-container">
+                    <div class="netex-audio-controls">
+                        <div class="netex-audio-controls-item netex-audio-button-play-pause-restart netex-audio-button-play"></div>
+                        <div class="netex-audio-time-container">
+                            <span class="netex-audio-time-current">00:00</span>
+                            <div class="netex-audio-progress-bar-container">
+                                <div class="netex-audio-progress-bar">
+                                    <div class="netex-audio-progress-bar-inner"></div>
+                                </div>
+                            </div>
+                            <span class="netex-audio-time-duration">00:00</span>
+                        </div>
+                        <div class="netex-audio-volume-control">
+                                <div class="netex-audio-volume-slider netex-audio-volume-draggable">
+                                    <div class="netex-audio-volume-slider-foreground"></div>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</noscript>
+
+
+
+
+
+
+                  <script src="commoncontents/ntxtmp/js/libs/jquery-2.1.1.min.js"></script><script src="commoncontents/kidsBox/js/translate.js"></script><script src="commoncontents/kidsBox/js/libs/mediaelement/mediaelement-and-player.js"></script><script src="commoncontents/kidsBox/js/netex/htmlActivity_min.js"></script><script src="trackingConfig.js"></script><script src="commoncontents/ntxtmp/js/libs/pointerEvents.js"></script><script src="commoncontents/ntxtmp/js/netex/ntxtmp_min.js"></script><script src="commoncontents/ntxtmp/js/netex/model/dbModel.js"></script><style>
+                .Wirisformula:not([width]) {
+                    vertical-align: middle !important;
+                    margin-bottom: -8px !important;
+                }
+            </style><style>
+                .mathquill_image {
+                    vertical-align: middle !important;
+                    margin-top: -3px !important;
+                }
+            </style></body></html>
